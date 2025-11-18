@@ -1,0 +1,15 @@
+/* Styles for hidden AI videos */
+[data-aiblocker-hidden="true"] {
+  display: none !important;
+}
+
+/* Badge for AI content indicators (future feature) */
+.ai-blocker-badge {
+  background: #ff4757;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-left: 8px;
+}
